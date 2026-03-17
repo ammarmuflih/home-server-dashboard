@@ -1,0 +1,22 @@
+.head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 1.25rem;
+}
+
+.head::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: var(--border);
+}
+
+.title {
+  font-size: 11px;
+  font-weight: 500;
+  font-family: var(--mono);
+  color: var(--text3);
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}

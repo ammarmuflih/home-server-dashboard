@@ -1,0 +1,49 @@
+:root {
+  --bg: #08090b;
+  --surface: #0f1115;
+  --surface2: #14171d;
+  --surface3: #1a1e27;
+  --border: #1f2433;
+  --border2: #252c3d;
+  --text: #e8eaf0;
+  --text2: #8b91a8;
+  --text3: #4a5068;
+  --accent: #4f7cff;
+  --accent2: #7c3aed;
+  --green: #22d47a;
+  --amber: #f59e0b;
+  --red: #f43f5e;
+  --sans: 'Geist', sans-serif;
+  --mono: 'Geist Mono', monospace;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--sans);
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+a { text-decoration: none; color: inherit; }
+
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(12px); }
+  to   { opacity: 1; transform: none; }
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50%       { opacity: 0.5; transform: scale(0.85); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}

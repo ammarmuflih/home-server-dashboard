@@ -1,0 +1,13 @@
+dashboard/
+├── public/
+│   └── index.html              ✅
+├── src/
+│   ├── App.jsx                 ✅
+│   ├── components/
+│   │   ├── Hero.jsx            ✅
+│   │   ├── StatCard.jsx        ✅ (menggantikan StatCard tunggal)
+│   │   ├── ServiceCard.jsx     ✅
+│   │   ├── ActivityLog.jsx     ✅
+│   │   └── ParticleCanvas.jsx  ✅
+│   └── index.css               ✅
+└── package.json                ✅
